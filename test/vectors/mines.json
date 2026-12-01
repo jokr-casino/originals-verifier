@@ -1,0 +1,138 @@
+[
+  {
+    "id": "mines-01",
+    "case": "cashout-few",
+    "game": "mines",
+    "source": "production",
+    "playedOn": "2026-11-14",
+    "input": {
+      "serverSeed": "92a2ff41345cba5a1da2b90f9d3a9bb0fdc29c93afa6696a57c3a8f9295a55a2",
+      "clientSeed": "8f19003e86d12538",
+      "nonce": 5,
+      "serverSeedHash": "a7af05829b7aabb55451d37004e977d2b41449bac1380ef63067dee43e7a7b20",
+      "grid": 25,
+      "mines": 5,
+      "revealed": [
+        16,
+        8
+      ],
+      "stake": 25
+    },
+    "expected": {
+      "minePositions": [
+        2,
+        6,
+        11,
+        13,
+        21
+      ],
+      "outcome": "safe",
+      "payout": 39
+    }
+  },
+  {
+    "id": "mines-02",
+    "case": "cashout-many",
+    "game": "mines",
+    "source": "production",
+    "playedOn": "2026-11-30",
+    "input": {
+      "serverSeed": "c390d91f4938261343ed1915c417af696c68400e01d1e9adf5869e258cfde288",
+      "clientSeed": "701a7a608b465822",
+      "nonce": 4601,
+      "serverSeedHash": "f092b2d0a4d0785a2cdd15355d883c2a8199837df8fce659095c969313d919b6",
+      "grid": 25,
+      "mines": 9,
+      "revealed": [
+        12,
+        21,
+        4,
+        16,
+        10,
+        1
+      ],
+      "stake": 25
+    },
+    "expected": {
+      "minePositions": [
+        3,
+        6,
+        9,
+        11,
+        14,
+        17,
+        19,
+        20,
+        23
+      ],
+      "outcome": "safe",
+      "payout": 547
+    }
+  },
+  {
+    "id": "mines-03",
+    "case": "lost-few",
+    "game": "mines",
+    "source": "production",
+    "playedOn": "2026-11-15",
+    "input": {
+      "serverSeed": "92a2ff41345cba5a1da2b90f9d3a9bb0fdc29c93afa6696a57c3a8f9295a55a2",
+      "clientSeed": "8f19003e86d12538",
+      "nonce": 25,
+      "serverSeedHash": "a7af05829b7aabb55451d37004e977d2b41449bac1380ef63067dee43e7a7b20",
+      "grid": 25,
+      "mines": 5,
+      "revealed": [
+        1,
+        12
+      ],
+      "stake": 12
+    },
+    "expected": {
+      "minePositions": [
+        2,
+        4,
+        12,
+        13,
+        19
+      ],
+      "outcome": "lost"
+    }
+  },
+  {
+    "id": "mines-04",
+    "case": "lost-many",
+    "game": "mines",
+    "source": "production",
+    "playedOn": "2026-11-16",
+    "input": {
+      "serverSeed": "af058b0f9551fa0714beedf019ade3cab6b04a70d59651414c6db6aeb18ab059",
+      "clientSeed": "ad39050daa9ee3f7",
+      "nonce": 14,
+      "serverSeedHash": "772e97bea1a593d11a57656759140026ba90c3ae618b3e8fec00d1cdfb4d6406",
+      "grid": 25,
+      "mines": 11,
+      "revealed": [
+        7,
+        2
+      ],
+      "stake": 17
+    },
+    "expected": {
+      "minePositions": [
+        0,
+        2,
+        3,
+        8,
+        11,
+        12,
+        13,
+        15,
+        16,
+        18,
+        20
+      ],
+      "outcome": "lost"
+    }
+  }
+]

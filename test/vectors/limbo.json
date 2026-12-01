@@ -1,0 +1,86 @@
+[
+  {
+    "id": "limbo-01",
+    "case": "loss-exact",
+    "game": "limbo",
+    "source": "production",
+    "playedOn": "2026-11-13",
+    "input": {
+      "serverSeed": "c16b15948863c933e0cb5a3b39587de2d571d0469df3a1fc578b93b9bd404eab",
+      "clientSeed": "af2c0b983d86d5e6",
+      "nonce": 8,
+      "serverSeedHash": "e3e06301c1f734650dc36b5595384e2ccdb56f92ca4925275796ea3cd4144549",
+      "targetCents": 200,
+      "stake": 10
+    },
+    "expected": {
+      "h": 3502292257,
+      "resultCents": 121,
+      "win": false,
+      "payout": 0
+    }
+  },
+  {
+    "id": "limbo-02",
+    "case": "win-down",
+    "game": "limbo",
+    "source": "production",
+    "playedOn": "2026-11-16",
+    "input": {
+      "serverSeed": "c16b15948863c933e0cb5a3b39587de2d571d0469df3a1fc578b93b9bd404eab",
+      "clientSeed": "af2c0b983d86d5e6",
+      "nonce": 197,
+      "serverSeedHash": "e3e06301c1f734650dc36b5595384e2ccdb56f92ca4925275796ea3cd4144549",
+      "targetCents": 150,
+      "stake": 17
+    },
+    "expected": {
+      "h": 1999727522,
+      "resultCents": 212,
+      "win": true,
+      "payout": 25
+    }
+  },
+  {
+    "id": "limbo-03",
+    "case": "win-exact",
+    "game": "limbo",
+    "source": "production",
+    "playedOn": "2026-11-13",
+    "input": {
+      "serverSeed": "27b8e6c076be60197eb04cda281d1e25746f6fb0078546253790a7d1f5a9bcc1",
+      "clientSeed": "3cece3a5b5549ee1",
+      "nonce": 0,
+      "serverSeedHash": "4ad2206f2dd6691e7e4897232fc909b3f96ee6f29ff181a6af3bf7d7e186d433",
+      "targetCents": 200,
+      "stake": 10
+    },
+    "expected": {
+      "h": 1563765494,
+      "resultCents": 271,
+      "win": true,
+      "payout": 20
+    }
+  },
+  {
+    "id": "limbo-04",
+    "case": "win-up",
+    "game": "limbo",
+    "source": "production",
+    "playedOn": "2026-11-16",
+    "input": {
+      "serverSeed": "c16b15948863c933e0cb5a3b39587de2d571d0469df3a1fc578b93b9bd404eab",
+      "clientSeed": "af2c0b983d86d5e6",
+      "nonce": 195,
+      "serverSeedHash": "e3e06301c1f734650dc36b5595384e2ccdb56f92ca4925275796ea3cd4144549",
+      "targetCents": 150,
+      "stake": 17
+    },
+    "expected": {
+      "h": 2489518967,
+      "resultCents": 170,
+      "win": true,
+      "payout": 26
+    }
+  }
+]

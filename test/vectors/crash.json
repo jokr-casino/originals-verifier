@@ -1,0 +1,182 @@
+[
+  {
+    "id": "crash-01",
+    "case": "high",
+    "game": "crash",
+    "source": "production",
+    "playedOn": "2026-11-13",
+    "input": {
+      "seed": "90364970caf83a2314fc22ba5b0f2c8ab538e94b5d091b5c9c5c1274bf63a4f9",
+      "salt": "v4-19b88754db1ca0db67e94850c3a3e62ecc7ff849833b7f7a5430f25ee4065b7e",
+      "hash": "2407baad98d03d26983d79a4dbeb63cb4c321ffabf1eaea50d08c7f8140094b8",
+      "terminalHash": "d159ed9c5b02b723ff3d3ecb8cc35eca5b90fdaca75a966b2f35e8e189b5d4dd",
+      "chainIndex": 6
+    },
+    "expected": {
+      "crashPoint": 15.11,
+      "hashMatches": true,
+      "chainIndex": 6,
+      "linkedToTerminalHash": true
+    }
+  },
+  {
+    "id": "crash-02",
+    "case": "huge",
+    "game": "crash",
+    "source": "production",
+    "playedOn": "2026-11-13",
+    "input": {
+      "seed": "d62922326bee147e8b02e54de70cbdb32fe6391a4edd0d0589a68bc110a07db9",
+      "salt": "v4-19b88754db1ca0db67e94850c3a3e62ecc7ff849833b7f7a5430f25ee4065b7e",
+      "hash": "7b6e037a3a501c2bdbb021300a0e64be8a33744e9d8834de956a464b2331666c",
+      "terminalHash": "d159ed9c5b02b723ff3d3ecb8cc35eca5b90fdaca75a966b2f35e8e189b5d4dd",
+      "chainIndex": 100
+    },
+    "expected": {
+      "crashPoint": 191.36,
+      "hashMatches": true,
+      "chainIndex": 100,
+      "linkedToTerminalHash": true
+    }
+  },
+  {
+    "id": "crash-03",
+    "case": "instant",
+    "game": "crash",
+    "source": "production",
+    "playedOn": "2026-11-13",
+    "input": {
+      "seed": "5cea2e8a1f1e25f97ab8ccfce30b9b95b1831aabb4a5ddb38f671144c40d20e0",
+      "salt": "v4-19b88754db1ca0db67e94850c3a3e62ecc7ff849833b7f7a5430f25ee4065b7e",
+      "hash": "c9c0e9d5284e9979a4bd4699f4a03f7df65c376be0fd7eb785e225ef1e7b24d2",
+      "terminalHash": "d159ed9c5b02b723ff3d3ecb8cc35eca5b90fdaca75a966b2f35e8e189b5d4dd",
+      "chainIndex": 32
+    },
+    "expected": {
+      "crashPoint": 1,
+      "hashMatches": true,
+      "chainIndex": 32,
+      "linkedToTerminalHash": true
+    }
+  },
+  {
+    "id": "crash-04",
+    "case": "low",
+    "game": "crash",
+    "source": "production",
+    "playedOn": "2026-11-13",
+    "input": {
+      "seed": "861f47d5d350eb1c107b7c2b0f563505d7d4979b5e5ff0854bd2a2a5a3c7a3ca",
+      "salt": "v4-19b88754db1ca0db67e94850c3a3e62ecc7ff849833b7f7a5430f25ee4065b7e",
+      "hash": "b45ccdb55e15206011fc6fae80bd4a06b2ff950612f0535cb0352b9a754be6d4",
+      "terminalHash": "d159ed9c5b02b723ff3d3ecb8cc35eca5b90fdaca75a966b2f35e8e189b5d4dd",
+      "chainIndex": 1
+    },
+    "expected": {
+      "crashPoint": 1.86,
+      "hashMatches": true,
+      "chainIndex": 1,
+      "linkedToTerminalHash": true
+    }
+  },
+  {
+    "id": "crash-05",
+    "case": "mid",
+    "game": "crash",
+    "source": "production",
+    "playedOn": "2026-11-13",
+    "input": {
+      "seed": "1055c2899a138c9673433efc775fdaf4df0294efccd3a6eaeeba269938de3d18",
+      "salt": "v4-19b88754db1ca0db67e94850c3a3e62ecc7ff849833b7f7a5430f25ee4065b7e",
+      "hash": "fe8b5b1457e9a670b79cdf3cf131985a4154c265df444d16b31cd54e4c6b3940",
+      "terminalHash": "d159ed9c5b02b723ff3d3ecb8cc35eca5b90fdaca75a966b2f35e8e189b5d4dd",
+      "chainIndex": 3
+    },
+    "expected": {
+      "crashPoint": 2.12,
+      "hashMatches": true,
+      "chainIndex": 3,
+      "linkedToTerminalHash": true
+    }
+  },
+  {
+    "id": "crash-06",
+    "case": "recent",
+    "game": "crash",
+    "source": "production",
+    "playedOn": "2026-12-01",
+    "input": {
+      "seed": "9f65a7dac258e248115b11f1e3c2fe564be4e5ce0cad98ef668dce0ba68a1392",
+      "salt": "v4-19b88754db1ca0db67e94850c3a3e62ecc7ff849833b7f7a5430f25ee4065b7e",
+      "hash": "c0e6ae61957b4f923398de192abe13d54bdb876a77dfec87870ace2bdeb673eb",
+      "terminalHash": "d159ed9c5b02b723ff3d3ecb8cc35eca5b90fdaca75a966b2f35e8e189b5d4dd",
+      "chainIndex": 54019
+    },
+    "expected": {
+      "crashPoint": 10.29,
+      "hashMatches": true,
+      "chainIndex": 54019,
+      "linkedToTerminalHash": true
+    }
+  },
+  {
+    "id": "crash-ref-01",
+    "case": "cashout-up",
+    "game": "crash",
+    "source": "server-code",
+    "input": {
+      "seed": "c66c04e718e3c1a8513ee5993a852da9e63882b36cfda286a5ff16b5bc828285",
+      "salt": "v4-4ac1e1d66d5fdef3a299b7d127d286c64875425113c69558c73125adc1f0e589",
+      "hash": "7e2e12d3b60328fffb59a4482ba85233c58636648189f37d64ea091d4bf4ba5b",
+      "playerId": "1000000001",
+      "stake": 193,
+      "m100": 160
+    },
+    "expected": {
+      "crashPoint": 1.96,
+      "hashMatches": true,
+      "cashedOut": true,
+      "payout": 309
+    }
+  },
+  {
+    "id": "crash-ref-02",
+    "case": "cashout-down",
+    "game": "crash",
+    "source": "server-code",
+    "input": {
+      "seed": "3e52eb67cd71f69cc3e5fcf13a86ec3b4217a0f5689afa81988dfba84ae436bb",
+      "salt": "v4-31385c80dd8d9171cba8ed6859f337d45aed764aa4d0b16c9a061be2d1865abd",
+      "hash": "5b4fe6cf9d02891137b97d509a442373b409f3b5cac9552424aea4162d799349",
+      "playerId": "1000000001",
+      "stake": 90,
+      "m100": 198
+    },
+    "expected": {
+      "crashPoint": 3.68,
+      "hashMatches": true,
+      "cashedOut": true,
+      "payout": 178
+    }
+  },
+  {
+    "id": "crash-ref-03",
+    "case": "cashout-exact",
+    "game": "crash",
+    "source": "server-code",
+    "input": {
+      "seed": "9fbab4811dffa8c1ded54c66d7e3942b24855299145525ff39392f17195cfa8b",
+      "salt": "v4-7073796a6363da24b9c6fab4645e192a64b32a0be54e2f3f2eeb1716940aaff4",
+      "hash": "f128cd35d70634ba2e655cb33385b41a80ef6358485739cceda0f3bde814d4f4",
+      "playerId": "1000000001",
+      "stake": 250,
+      "m100": 170
+    },
+    "expected": {
+      "crashPoint": 1.93,
+      "hashMatches": true,
+      "cashedOut": true,
+      "payout": 425
+    }
+  }
+]

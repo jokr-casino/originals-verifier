@@ -1,0 +1,262 @@
+[
+  {
+    "id": "blackjack-01",
+    "case": "single-blackjack-short",
+    "game": "blackjack",
+    "source": "production",
+    "playedOn": "2026-11-19",
+    "input": {
+      "serverSeed": "74c7d703eb31765bed7fb74e24de69a992f304b7222eeb4a4e92bee38da3d89f",
+      "clientSeed": "abda9cbd77f0dd64",
+      "nonce": 34,
+      "serverSeedHash": "64e0b9a949bf16b04088cb3b187c12bb599bdfb0a809242a7f1a0f23b53263b6",
+      "hands": [
+        [
+          {
+            "rank": "J",
+            "suit": "clubs"
+          },
+          {
+            "rank": "A",
+            "suit": "diamonds"
+          }
+        ]
+      ],
+      "dealer": [
+        {
+          "rank": "8",
+          "suit": "hearts"
+        },
+        {
+          "rank": "3",
+          "suit": "clubs"
+        }
+      ]
+    },
+    "expected": {
+      "matches": true
+    }
+  },
+  {
+    "id": "blackjack-02",
+    "case": "single-lose-long",
+    "game": "blackjack",
+    "source": "production",
+    "playedOn": "2026-11-13",
+    "input": {
+      "serverSeed": "74c7d703eb31765bed7fb74e24de69a992f304b7222eeb4a4e92bee38da3d89f",
+      "clientSeed": "abda9cbd77f0dd64",
+      "nonce": 3,
+      "serverSeedHash": "64e0b9a949bf16b04088cb3b187c12bb599bdfb0a809242a7f1a0f23b53263b6",
+      "hands": [
+        [
+          {
+            "rank": "2",
+            "suit": "spades"
+          },
+          {
+            "rank": "5",
+            "suit": "hearts"
+          },
+          {
+            "rank": "A",
+            "suit": "diamonds"
+          }
+        ]
+      ],
+      "dealer": [
+        {
+          "rank": "10",
+          "suit": "clubs"
+        },
+        {
+          "rank": "4",
+          "suit": "diamonds"
+        },
+        {
+          "rank": "A",
+          "suit": "hearts"
+        },
+        {
+          "rank": "6",
+          "suit": "diamonds"
+        }
+      ]
+    },
+    "expected": {
+      "matches": true
+    }
+  },
+  {
+    "id": "blackjack-03",
+    "case": "single-lose-short",
+    "game": "blackjack",
+    "source": "production",
+    "playedOn": "2026-11-13",
+    "input": {
+      "serverSeed": "74c7d703eb31765bed7fb74e24de69a992f304b7222eeb4a4e92bee38da3d89f",
+      "clientSeed": "abda9cbd77f0dd64",
+      "nonce": 7,
+      "serverSeedHash": "64e0b9a949bf16b04088cb3b187c12bb599bdfb0a809242a7f1a0f23b53263b6",
+      "hands": [
+        [
+          {
+            "rank": "4",
+            "suit": "diamonds"
+          },
+          {
+            "rank": "3",
+            "suit": "diamonds"
+          },
+          {
+            "rank": "Q",
+            "suit": "clubs"
+          }
+        ]
+      ],
+      "dealer": [
+        {
+          "rank": "J",
+          "suit": "diamonds"
+        },
+        {
+          "rank": "8",
+          "suit": "clubs"
+        }
+      ]
+    },
+    "expected": {
+      "matches": true
+    }
+  },
+  {
+    "id": "blackjack-04",
+    "case": "single-push-long",
+    "game": "blackjack",
+    "source": "production",
+    "playedOn": "2026-11-14",
+    "input": {
+      "serverSeed": "c16b15948863c933e0cb5a3b39587de2d571d0469df3a1fc578b93b9bd404eab",
+      "clientSeed": "af2c0b983d86d5e6",
+      "nonce": 173,
+      "serverSeedHash": "e3e06301c1f734650dc36b5595384e2ccdb56f92ca4925275796ea3cd4144549",
+      "hands": [
+        [
+          {
+            "rank": "3",
+            "suit": "spades"
+          },
+          {
+            "rank": "6",
+            "suit": "clubs"
+          },
+          {
+            "rank": "J",
+            "suit": "clubs"
+          }
+        ]
+      ],
+      "dealer": [
+        {
+          "rank": "6",
+          "suit": "hearts"
+        },
+        {
+          "rank": "9",
+          "suit": "diamonds"
+        },
+        {
+          "rank": "4",
+          "suit": "spades"
+        }
+      ]
+    },
+    "expected": {
+      "matches": true
+    }
+  },
+  {
+    "id": "blackjack-05",
+    "case": "single-push-short",
+    "game": "blackjack",
+    "source": "production",
+    "playedOn": "2026-11-13",
+    "input": {
+      "serverSeed": "74c7d703eb31765bed7fb74e24de69a992f304b7222eeb4a4e92bee38da3d89f",
+      "clientSeed": "abda9cbd77f0dd64",
+      "nonce": 5,
+      "serverSeedHash": "64e0b9a949bf16b04088cb3b187c12bb599bdfb0a809242a7f1a0f23b53263b6",
+      "hands": [
+        [
+          {
+            "rank": "9",
+            "suit": "clubs"
+          },
+          {
+            "rank": "Q",
+            "suit": "diamonds"
+          }
+        ]
+      ],
+      "dealer": [
+        {
+          "rank": "9",
+          "suit": "diamonds"
+        },
+        {
+          "rank": "J",
+          "suit": "spades"
+        }
+      ]
+    },
+    "expected": {
+      "matches": true
+    }
+  },
+  {
+    "id": "blackjack-06",
+    "case": "single-win-long",
+    "game": "blackjack",
+    "source": "production",
+    "playedOn": "2026-11-13",
+    "input": {
+      "serverSeed": "74c7d703eb31765bed7fb74e24de69a992f304b7222eeb4a4e92bee38da3d89f",
+      "clientSeed": "abda9cbd77f0dd64",
+      "nonce": 2,
+      "serverSeedHash": "64e0b9a949bf16b04088cb3b187c12bb599bdfb0a809242a7f1a0f23b53263b6",
+      "hands": [
+        [
+          {
+            "rank": "A",
+            "suit": "spades"
+          },
+          {
+            "rank": "9",
+            "suit": "diamonds"
+          }
+        ]
+      ],
+      "dealer": [
+        {
+          "rank": "8",
+          "suit": "spades"
+        },
+        {
+          "rank": "3",
+          "suit": "hearts"
+        },
+        {
+          "rank": "2",
+          "suit": "clubs"
+        },
+        {
+          "rank": "6",
+          "suit": "clubs"
+        }
+      ]
+    },
+    "expected": {
+      "matches": true
+    }
+  }
+]

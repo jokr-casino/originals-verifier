@@ -1,0 +1,21 @@
+{
+  "name": "@jokr-casino/originals-verifier",
+  "version": "0.1.0",
+  "description": "Open-source verifier for JOKR Originals rounds: recompute a result from the published hash, seeds and nonce.",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "homepage": "https://jokr.casino/guides/provably-fair",
+  "repository": { "type": "git", "url": "git+https://github.com/jokr-casino/originals-verifier.git" },
+  "bugs": { "url": "https://github.com/jokr-casino/originals-verifier/issues" },
+  "keywords": ["provably-fair", "hmac-sha256", "commit-reveal", "telegram-mini-app", "verifier"],
+  "engines": { "node": ">=20" },
+  "exports": { ".": "./src/index.mjs", "./core": "./src/core.mjs", "./games/*": "./src/games/*.mjs", "./tables/*": "./src/tables/*.mjs" },
+  "bin": { "originals-verify": "bin/verify.mjs" },
+  "files": ["src", "bin", "README.md", "LICENSE", "CHANGELOG.md", "SECURITY.md"],
+  "scripts": {
+    "test": "node --test test/core.test.mjs test/vectors.test.mjs",
+    "verify": "node bin/verify.mjs",
+    "build:pages": "node scripts/build-pages.mjs"
+  }
+}

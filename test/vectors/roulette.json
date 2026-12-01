@@ -1,0 +1,270 @@
+[
+  {
+    "id": "roulette-01",
+    "case": "loss-black",
+    "game": "roulette",
+    "source": "production",
+    "playedOn": "2026-11-13",
+    "input": {
+      "serverSeed": "c16b15948863c933e0cb5a3b39587de2d571d0469df3a1fc578b93b9bd404eab",
+      "clientSeed": "af2c0b983d86d5e6",
+      "nonce": 2,
+      "serverSeedHash": "e3e06301c1f734650dc36b5595384e2ccdb56f92ca4925275796ea3cd4144549",
+      "bets": [
+        {
+          "type": "black",
+          "amount": 10
+        },
+        {
+          "type": "black",
+          "amount": 10
+        },
+        {
+          "type": "black",
+          "amount": 10
+        },
+        {
+          "type": "black",
+          "amount": 10
+        },
+        {
+          "type": "black",
+          "amount": 10
+        },
+        {
+          "type": "straight",
+          "value": 0,
+          "amount": 10
+        }
+      ]
+    },
+    "expected": {
+      "pocket": 34,
+      "zeroRefund": 0,
+      "stake": 60,
+      "payout": 0
+    }
+  },
+  {
+    "id": "roulette-02",
+    "case": "loss-dozen1",
+    "game": "roulette",
+    "source": "production",
+    "playedOn": "2026-11-14",
+    "input": {
+      "serverSeed": "92a2ff41345cba5a1da2b90f9d3a9bb0fdc29c93afa6696a57c3a8f9295a55a2",
+      "clientSeed": "8f19003e86d12538",
+      "nonce": 2,
+      "serverSeedHash": "a7af05829b7aabb55451d37004e977d2b41449bac1380ef63067dee43e7a7b20",
+      "bets": [
+        {
+          "type": "dozen1",
+          "amount": 10
+        }
+      ]
+    },
+    "expected": {
+      "pocket": 25,
+      "zeroRefund": 0,
+      "stake": 10,
+      "payout": 0
+    }
+  },
+  {
+    "id": "roulette-03",
+    "case": "loss-dozen2",
+    "game": "roulette",
+    "source": "production",
+    "playedOn": "2026-11-14",
+    "input": {
+      "serverSeed": "92a2ff41345cba5a1da2b90f9d3a9bb0fdc29c93afa6696a57c3a8f9295a55a2",
+      "clientSeed": "8f19003e86d12538",
+      "nonce": 1,
+      "serverSeedHash": "a7af05829b7aabb55451d37004e977d2b41449bac1380ef63067dee43e7a7b20",
+      "bets": [
+        {
+          "type": "dozen2",
+          "amount": 10
+        }
+      ]
+    },
+    "expected": {
+      "pocket": 36,
+      "zeroRefund": 0,
+      "stake": 10,
+      "payout": 0
+    }
+  },
+  {
+    "id": "roulette-04",
+    "case": "loss-red",
+    "game": "roulette",
+    "source": "production",
+    "playedOn": "2026-11-13",
+    "input": {
+      "serverSeed": "c16b15948863c933e0cb5a3b39587de2d571d0469df3a1fc578b93b9bd404eab",
+      "clientSeed": "af2c0b983d86d5e6",
+      "nonce": 6,
+      "serverSeedHash": "e3e06301c1f734650dc36b5595384e2ccdb56f92ca4925275796ea3cd4144549",
+      "bets": [
+        {
+          "type": "red",
+          "amount": 10
+        },
+        {
+          "type": "red",
+          "amount": 10
+        },
+        {
+          "type": "red",
+          "amount": 10
+        },
+        {
+          "type": "red",
+          "amount": 10
+        },
+        {
+          "type": "red",
+          "amount": 10
+        },
+        {
+          "type": "red",
+          "amount": 10
+        },
+        {
+          "type": "red",
+          "amount": 10
+        },
+        {
+          "type": "red",
+          "amount": 10
+        },
+        {
+          "type": "red",
+          "amount": 10
+        },
+        {
+          "type": "red",
+          "amount": 10
+        },
+        {
+          "type": "straight",
+          "value": 0,
+          "amount": 10
+        },
+        {
+          "type": "straight",
+          "value": 0,
+          "amount": 10
+        }
+      ]
+    },
+    "expected": {
+      "pocket": 17,
+      "zeroRefund": 0,
+      "stake": 120,
+      "payout": 0
+    }
+  },
+  {
+    "id": "roulette-05",
+    "case": "loss-straight",
+    "game": "roulette",
+    "source": "production",
+    "playedOn": "2026-11-13",
+    "input": {
+      "serverSeed": "c16b15948863c933e0cb5a3b39587de2d571d0469df3a1fc578b93b9bd404eab",
+      "clientSeed": "af2c0b983d86d5e6",
+      "nonce": 0,
+      "serverSeedHash": "e3e06301c1f734650dc36b5595384e2ccdb56f92ca4925275796ea3cd4144549",
+      "bets": [
+        {
+          "type": "straight",
+          "value": 0,
+          "amount": 10
+        },
+        {
+          "type": "black",
+          "amount": 10
+        },
+        {
+          "type": "black",
+          "amount": 10
+        },
+        {
+          "type": "black",
+          "amount": 10
+        }
+      ]
+    },
+    "expected": {
+      "pocket": 25,
+      "zeroRefund": 0,
+      "stake": 40,
+      "payout": 0
+    }
+  },
+  {
+    "id": "roulette-06",
+    "case": "win-black",
+    "game": "roulette",
+    "source": "production",
+    "playedOn": "2026-11-13",
+    "input": {
+      "serverSeed": "c16b15948863c933e0cb5a3b39587de2d571d0469df3a1fc578b93b9bd404eab",
+      "clientSeed": "af2c0b983d86d5e6",
+      "nonce": 1,
+      "serverSeedHash": "e3e06301c1f734650dc36b5595384e2ccdb56f92ca4925275796ea3cd4144549",
+      "bets": [
+        {
+          "type": "black",
+          "amount": 10
+        },
+        {
+          "type": "black",
+          "amount": 10
+        },
+        {
+          "type": "black",
+          "amount": 10
+        },
+        {
+          "type": "black",
+          "amount": 10
+        },
+        {
+          "type": "black",
+          "amount": 10
+        },
+        {
+          "type": "black",
+          "amount": 10
+        },
+        {
+          "type": "black",
+          "amount": 10
+        },
+        {
+          "type": "black",
+          "amount": 10
+        },
+        {
+          "type": "straight",
+          "value": 0,
+          "amount": 10
+        },
+        {
+          "type": "straight",
+          "value": 0,
+          "amount": 10
+        }
+      ]
+    },
+    "expected": {
+      "pocket": 35,
+      "zeroRefund": 0,
+      "stake": 100,
+      "payout": 160
+    }
+  }
+]

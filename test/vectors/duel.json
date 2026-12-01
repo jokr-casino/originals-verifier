@@ -1,0 +1,109 @@
+[
+  {
+    "id": "duel-ref-01",
+    "case": "server-code",
+    "game": "duel",
+    "source": "server-code",
+    "input": {
+      "serverSeed": "4f61e0beff8495611d925c50d491889744a0771467197169477a54e731c21369",
+      "clientSeed": "78c411e56e7d5c49",
+      "nonce": 133,
+      "serverSeedHash": "93d5d1280e39d83dbc26c4e5b1e23f672ff4f5374cec1e3812639d168bdf1cf5",
+      "rounds": 6,
+      "pot": 2484
+    },
+    "expected": {
+      "houseCards": [
+        "blue",
+        "red",
+        "red",
+        "orange",
+        "orange",
+        "orange"
+      ],
+      "commission": {
+        "fee": 25
+      }
+    }
+  },
+  {
+    "id": "duel-ref-02",
+    "case": "server-code",
+    "game": "duel",
+    "source": "server-code",
+    "input": {
+      "serverSeed": "c7642b96af4f2a618e0303c412738dbc7ca3ec311292bdf2ef8ac53f7afd1027",
+      "clientSeed": "5cb66c70a1b67555",
+      "nonce": 405,
+      "serverSeedHash": "171277761d34cede879be1fc3a305c0faf112d3327b65c11e25d8571d278bd3c",
+      "rounds": 5,
+      "pot": 3750
+    },
+    "expected": {
+      "houseCards": [
+        "blue",
+        "blue",
+        "blue",
+        "orange",
+        "red"
+      ],
+      "commission": {
+        "fee": 37
+      }
+    }
+  },
+  {
+    "id": "duel-ref-03",
+    "case": "server-code",
+    "game": "duel",
+    "source": "server-code",
+    "input": {
+      "serverSeed": "d741379052baed0c705cb773f6fbd258ad2dc92efefef5e415ea572688e7e542",
+      "clientSeed": "6f7f750a88c19db9",
+      "nonce": 393,
+      "serverSeedHash": "8de80ccc18a92b73dfb1d6e2d9e62df6940bdfe704311a5c9e47684c4f865012",
+      "rounds": 5,
+      "pot": 5386
+    },
+    "expected": {
+      "houseCards": [
+        "red",
+        "blue",
+        "orange",
+        "red",
+        "red"
+      ],
+      "commission": {
+        "fee": 54
+      }
+    }
+  },
+  {
+    "id": "duel-ref-04",
+    "case": "server-code",
+    "game": "duel",
+    "source": "server-code",
+    "input": {
+      "serverSeed": "ad85304c682909633fae506d41d13ef7829c99774ee1d0b8513fc6dab983d7f6",
+      "clientSeed": "d53f0db0e8b18c72",
+      "nonce": 153,
+      "serverSeedHash": "e745df70e122675d7a5898d566356b0b1317c7a260215bff410da036719322d7",
+      "rounds": 7,
+      "pot": 1312
+    },
+    "expected": {
+      "houseCards": [
+        "blue",
+        "orange",
+        "orange",
+        "blue",
+        "orange",
+        "red",
+        "orange"
+      ],
+      "commission": {
+        "fee": 14
+      }
+    }
+  }
+]

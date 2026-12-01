@@ -1,0 +1,100 @@
+[
+  {
+    "id": "coinflip-ref-01",
+    "case": "lost-0",
+    "game": "coinflip",
+    "source": "server-code",
+    "input": {
+      "serverSeed": "330c7e105a37db055423a341eb82dcb2bdcd29d81b0bba326ae9c2df9604293e",
+      "clientSeed": "f29d6c0274c6b68b",
+      "nonce": 476,
+      "serverSeedHash": "f961a8975eaeee600c3ddf4e37bf881d6d692e6b1b88b11d8b9511a6ed414872",
+      "picks": [
+        "tails"
+      ],
+      "stake": 33
+    },
+    "expected": {
+      "flips": [
+        0
+      ],
+      "wins": 0,
+      "outcome": "lost",
+      "payout": 0
+    }
+  },
+  {
+    "id": "coinflip-ref-02",
+    "case": "lost-1",
+    "game": "coinflip",
+    "source": "server-code",
+    "input": {
+      "serverSeed": "d06b153ff4945c28cd7cc3da74c8e4cecbfd60f1372884271394683e0d33a74e",
+      "clientSeed": "ec670f8066daf885",
+      "nonce": 136,
+      "serverSeedHash": "3e380224c93d83d5a35af95bd22e998d93f62ac31dab98c00997641b5559e01f",
+      "picks": [
+        "tails",
+        "heads"
+      ],
+      "stake": 63
+    },
+    "expected": {
+      "flips": [
+        1,
+        1
+      ],
+      "wins": 1,
+      "outcome": "lost",
+      "payout": 0
+    }
+  },
+  {
+    "id": "coinflip-ref-03",
+    "case": "cashout-up",
+    "game": "coinflip",
+    "source": "server-code",
+    "input": {
+      "serverSeed": "81daa978e33b4e43cac05f3a15e088320751dda00d69bbbf30ac5c32f3c746c6",
+      "clientSeed": "8142459a3e449542",
+      "nonce": 234,
+      "serverSeedHash": "03c424c3dfdd1f155ae0eafdd7338ac1b26b066f22205f7432c39e4d677d3e69",
+      "picks": [
+        "tails"
+      ],
+      "stake": 68
+    },
+    "expected": {
+      "flips": [
+        1
+      ],
+      "wins": 1,
+      "outcome": "cashout",
+      "payout": 135
+    }
+  },
+  {
+    "id": "coinflip-ref-04",
+    "case": "cashout-down",
+    "game": "coinflip",
+    "source": "server-code",
+    "input": {
+      "serverSeed": "125e7037b8810ce4b9be1bd70882365de4aca0ca2bfbe05456992d0b23e6225c",
+      "clientSeed": "a6b0cfa977113a49",
+      "nonce": 126,
+      "serverSeedHash": "7761e0477204c2a3d67bf23376be1f12fd02a6a5b889e911986fdd7deeacee26",
+      "picks": [
+        "tails"
+      ],
+      "stake": 37
+    },
+    "expected": {
+      "flips": [
+        1
+      ],
+      "wins": 1,
+      "outcome": "cashout",
+      "payout": 73
+    }
+  }
+]

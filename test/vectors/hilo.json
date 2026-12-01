@@ -1,0 +1,138 @@
+[
+  {
+    "id": "hilo-01",
+    "case": "cashout-noskip-down",
+    "game": "hilo",
+    "source": "production",
+    "playedOn": "2026-11-29",
+    "input": {
+      "serverSeed": "c390d91f4938261343ed1915c417af696c68400e01d1e9adf5869e258cfde288",
+      "clientSeed": "701a7a608b465822",
+      "nonce": 174,
+      "serverSeedHash": "f092b2d0a4d0785a2cdd15355d883c2a8199837df8fce659095c969313d919b6",
+      "picks": [
+        "lo",
+        "hi",
+        "lo",
+        "lo"
+      ],
+      "stake": 20
+    },
+    "expected": {
+      "cards": [
+        18,
+        29,
+        12,
+        30,
+        3
+      ],
+      "wins": 4,
+      "multNum": "28561",
+      "multDen": "3600",
+      "outcome": "cashout",
+      "payout": 157
+    }
+  },
+  {
+    "id": "hilo-02",
+    "case": "cashout-noskip-up",
+    "game": "hilo",
+    "source": "production",
+    "playedOn": "2026-11-29",
+    "input": {
+      "serverSeed": "c390d91f4938261343ed1915c417af696c68400e01d1e9adf5869e258cfde288",
+      "clientSeed": "701a7a608b465822",
+      "nonce": 175,
+      "serverSeedHash": "f092b2d0a4d0785a2cdd15355d883c2a8199837df8fce659095c969313d919b6",
+      "picks": [
+        "hi",
+        "lo",
+        "lo"
+      ],
+      "stake": 20
+    },
+    "expected": {
+      "cards": [
+        42,
+        34,
+        27,
+        14
+      ],
+      "wins": 3,
+      "multNum": "2197",
+      "multDen": "180",
+      "outcome": "cashout",
+      "payout": 242
+    }
+  },
+  {
+    "id": "hilo-03",
+    "case": "lost-noskip-exact",
+    "game": "hilo",
+    "source": "production",
+    "playedOn": "2026-11-29",
+    "input": {
+      "serverSeed": "c390d91f4938261343ed1915c417af696c68400e01d1e9adf5869e258cfde288",
+      "clientSeed": "701a7a608b465822",
+      "nonce": 172,
+      "serverSeedHash": "f092b2d0a4d0785a2cdd15355d883c2a8199837df8fce659095c969313d919b6",
+      "picks": [
+        "lo"
+      ],
+      "stake": 20
+    },
+    "expected": {
+      "cards": [
+        8,
+        23
+      ],
+      "wins": 0,
+      "multNum": "1",
+      "multDen": "1",
+      "outcome": "lost",
+      "payout": 0
+    }
+  },
+  {
+    "id": "hilo-04",
+    "case": "lost-skip-exact",
+    "game": "hilo",
+    "source": "production",
+    "playedOn": "2026-11-29",
+    "input": {
+      "serverSeed": "c390d91f4938261343ed1915c417af696c68400e01d1e9adf5869e258cfde288",
+      "clientSeed": "701a7a608b465822",
+      "nonce": 380,
+      "serverSeedHash": "f092b2d0a4d0785a2cdd15355d883c2a8199837df8fce659095c969313d919b6",
+      "picks": [
+        "skip",
+        "lo",
+        "lo",
+        "hi",
+        "lo",
+        "lo",
+        "hi",
+        "hi"
+      ],
+      "stake": 29
+    },
+    "expected": {
+      "cards": [
+        40,
+        10,
+        4,
+        0,
+        12,
+        23,
+        0,
+        30,
+        27
+      ],
+      "wins": 6,
+      "multNum": "4826809",
+      "multDen": "1045440",
+      "outcome": "lost",
+      "payout": 0
+    }
+  }
+]

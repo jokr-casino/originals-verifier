@@ -1,0 +1,107 @@
+[
+  {
+    "id": "wheel-01",
+    "case": "low-loss-exact",
+    "game": "wheel",
+    "source": "production",
+    "playedOn": "2026-11-14",
+    "input": {
+      "serverSeed": "c16b15948863c933e0cb5a3b39587de2d571d0469df3a1fc578b93b9bd404eab",
+      "clientSeed": "af2c0b983d86d5e6",
+      "nonce": 84,
+      "serverSeedHash": "e3e06301c1f734650dc36b5595384e2ccdb56f92ca4925275796ea3cd4144549",
+      "segments": 10,
+      "risk": "low",
+      "stake": 83
+    },
+    "expected": {
+      "segment": 7,
+      "m100": 0,
+      "payout": 0
+    }
+  },
+  {
+    "id": "wheel-02",
+    "case": "low-win-down",
+    "game": "wheel",
+    "source": "production",
+    "playedOn": "2026-11-13",
+    "input": {
+      "serverSeed": "c16b15948863c933e0cb5a3b39587de2d571d0469df3a1fc578b93b9bd404eab",
+      "clientSeed": "af2c0b983d86d5e6",
+      "nonce": 29,
+      "serverSeedHash": "e3e06301c1f734650dc36b5595384e2ccdb56f92ca4925275796ea3cd4144549",
+      "segments": 10,
+      "risk": "low",
+      "stake": 20
+    },
+    "expected": {
+      "segment": 3,
+      "m100": 120,
+      "payout": 24
+    }
+  },
+  {
+    "id": "wheel-03",
+    "case": "low-win-up",
+    "game": "wheel",
+    "source": "production",
+    "playedOn": "2026-11-14",
+    "input": {
+      "serverSeed": "c16b15948863c933e0cb5a3b39587de2d571d0469df3a1fc578b93b9bd404eab",
+      "clientSeed": "af2c0b983d86d5e6",
+      "nonce": 85,
+      "serverSeedHash": "e3e06301c1f734650dc36b5595384e2ccdb56f92ca4925275796ea3cd4144549",
+      "segments": 10,
+      "risk": "low",
+      "stake": 166
+    },
+    "expected": {
+      "segment": 5,
+      "m100": 120,
+      "payout": 200
+    }
+  },
+  {
+    "id": "wheel-04",
+    "case": "medium-loss-exact",
+    "game": "wheel",
+    "source": "production",
+    "playedOn": "2026-11-13",
+    "input": {
+      "serverSeed": "c16b15948863c933e0cb5a3b39587de2d571d0469df3a1fc578b93b9bd404eab",
+      "clientSeed": "af2c0b983d86d5e6",
+      "nonce": 23,
+      "serverSeedHash": "e3e06301c1f734650dc36b5595384e2ccdb56f92ca4925275796ea3cd4144549",
+      "segments": 10,
+      "risk": "medium",
+      "stake": 40
+    },
+    "expected": {
+      "segment": 8,
+      "m100": 0,
+      "payout": 0
+    }
+  },
+  {
+    "id": "wheel-05",
+    "case": "medium-win-down",
+    "game": "wheel",
+    "source": "production",
+    "playedOn": "2026-11-13",
+    "input": {
+      "serverSeed": "c16b15948863c933e0cb5a3b39587de2d571d0469df3a1fc578b93b9bd404eab",
+      "clientSeed": "af2c0b983d86d5e6",
+      "nonce": 25,
+      "serverSeedHash": "e3e06301c1f734650dc36b5595384e2ccdb56f92ca4925275796ea3cd4144549",
+      "segments": 10,
+      "risk": "medium",
+      "stake": 160
+    },
+    "expected": {
+      "segment": 7,
+      "m100": 150,
+      "payout": 240
+    }
+  }
+]

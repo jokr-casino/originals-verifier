@@ -1,0 +1,113 @@
+[
+  {
+    "id": "plinko-01",
+    "case": "high-down",
+    "game": "plinko",
+    "source": "production",
+    "playedOn": "2026-11-29",
+    "input": {
+      "serverSeed": "c390d91f4938261343ed1915c417af696c68400e01d1e9adf5869e258cfde288",
+      "clientSeed": "701a7a608b465822",
+      "nonce": 512,
+      "serverSeedHash": "f092b2d0a4d0785a2cdd15355d883c2a8199837df8fce659095c969313d919b6",
+      "rows": 14,
+      "risk": "high",
+      "stake": 20
+    },
+    "expected": {
+      "path": [
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        1
+      ],
+      "bucket": 11,
+      "m100": 501,
+      "payout": 100
+    }
+  },
+  {
+    "id": "plinko-02",
+    "case": "high-exact",
+    "game": "plinko",
+    "source": "production",
+    "playedOn": "2026-11-29",
+    "input": {
+      "serverSeed": "c390d91f4938261343ed1915c417af696c68400e01d1e9adf5869e258cfde288",
+      "clientSeed": "701a7a608b465822",
+      "nonce": 499,
+      "serverSeedHash": "f092b2d0a4d0785a2cdd15355d883c2a8199837df8fce659095c969313d919b6",
+      "rows": 14,
+      "risk": "high",
+      "stake": 20
+    },
+    "expected": {
+      "path": [
+        0,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        1
+      ],
+      "bucket": 5,
+      "m100": 30,
+      "payout": 6
+    }
+  },
+  {
+    "id": "plinko-03",
+    "case": "high-up",
+    "game": "plinko",
+    "source": "production",
+    "playedOn": "2026-11-29",
+    "input": {
+      "serverSeed": "c390d91f4938261343ed1915c417af696c68400e01d1e9adf5869e258cfde288",
+      "clientSeed": "701a7a608b465822",
+      "nonce": 729,
+      "serverSeedHash": "f092b2d0a4d0785a2cdd15355d883c2a8199837df8fce659095c969313d919b6",
+      "rows": 14,
+      "risk": "high",
+      "stake": 29
+    },
+    "expected": {
+      "path": [
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        0,
+        1
+      ],
+      "bucket": 9,
+      "m100": 30,
+      "payout": 9
+    }
+  }
+]

@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verify a round - JOKR Originals verifier</title>
+<meta name="description" content="Recompute the result of a JOKR Originals round in your browser, from the published hash, seeds and nonce. Open source, runs locally.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>Verify a round</h1>
+    <p>Recompute the result of a JOKR Originals round from the values the game publishes. Everything is computed in this page: nothing you type is sent anywhere.</p>
+  </header>
+
+  <form id="form" autocomplete="off" novalidate>
+    <div class="field">
+      <label for="game">Game</label>
+      <select id="game" name="game"></select>
+    </div>
+    <p id="rule" class="rule"></p>
+    <div id="fields"></div>
+    <div class="actions">
+      <button type="submit" id="go">Verify</button>
+      <button type="button" id="example" class="ghost">Load an example</button>
+      <button type="button" id="clear" class="ghost">Clear</button>
+    </div>
+  </form>
+
+  <section id="result" aria-live="polite" hidden>
+    <h2>Result</h2>
+    <ul id="checks" class="checks"></ul>
+    <dl id="summary" class="summary"></dl>
+    <details>
+      <summary>Full output (JSON)</summary>
+      <pre id="json"></pre>
+    </details>
+  </section>
+  <p id="error" class="error" role="alert" hidden></p>
+
+  <section class="notes">
+    <h2>Where to find the values</h2>
+    <ul>
+      <li><strong>Server seed hash, client seed, nonce</strong>: in the Fairness panel of the game and on each bet record.</li>
+      <li><strong>Server seed</strong>: revealed on your past bets after you press "New seed". A seed in use is never shown.</li>
+      <li><strong>Crash</strong>: the seed, salt and hash of a round are on the bet record after the crash; the terminal hash of the chain is published by the game.</li>
+    </ul>
+    <h2>What a check proves</h2>
+    <p>A matching hash proves the seed was fixed before you bet, and a matching result proves the outcome was derived from it by the published method. It does not prove that the server could not have chosen its seeds: your own client seed is the protection against that.</p>
+  </section>
+
+  <footer>
+    <p>How it works, game by game: <a href="https://jokr.casino/guides/provably-fair">Provably fair guide</a>.</p>
+    <p>Source code, test vectors and command line: <a href="https://github.com/jokr-casino/originals-verifier">jokr-casino/originals-verifier</a> (MIT licence). Version <span id="version"></span>.</p>
+  </footer>
+</main>
+<script type="module" src="app.mjs"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+[
+  {
+    "id": "dice-01",
+    "case": "under-loss-exact",
+    "game": "dice",
+    "source": "production",
+    "playedOn": "2026-11-16",
+    "input": {
+      "serverSeed": "294dc764a6b5bfdbade1be51f036d25a6285069cd74a9dbbb74e5125973ab026",
+      "clientSeed": "180bc20729db1ff8",
+      "nonce": 23,
+      "serverSeedHash": "044e57beb54bb6fd90c15c34e2e29f69e6cf2c9ed93f8b420ca110511e30f0b2",
+      "chanceBp": 9800,
+      "mode": "under",
+      "stake": 17
+    },
+    "expected": {
+      "roll": 9884,
+      "win": false,
+      "payout": 0
+    }
+  },
+  {
+    "id": "dice-02",
+    "case": "under-win-down",
+    "game": "dice",
+    "source": "production",
+    "playedOn": "2026-11-15",
+    "input": {
+      "serverSeed": "d3248a314c305b795544eeb1d659523cb3927a4a19214081c239c685dc5b68a3",
+      "clientSeed": "82385d58b92cd028",
+      "nonce": 0,
+      "serverSeedHash": "a39786da31749c03dc87cac7b56ec97cc556331e221806a3c8dd2d5f902044e1",
+      "chanceBp": 5000,
+      "mode": "under",
+      "stake": 16
+    },
+    "expected": {
+      "roll": 3994,
+      "win": true,
+      "payout": 31
+    }
+  },
+  {
+    "id": "dice-03",
+    "case": "under-win-up",
+    "game": "dice",
+    "source": "production",
+    "playedOn": "2026-11-15",
+    "input": {
+      "serverSeed": "a4b124778adcd6980d19ea6a3b666be2ae2e2b8029a3b4b65379110ca0b8b22d",
+      "clientSeed": "06c1848198bef7c2",
+      "nonce": 0,
+      "serverSeedHash": "2db69fbb2b57c306f620e2803b24e7c2f61eb68b7cb243bf0b28a6fd04a4df52",
+      "chanceBp": 5000,
+      "mode": "under",
+      "stake": 15
+    },
+    "expected": {
+      "roll": 432,
+      "win": true,
+      "payout": 30
+    }
+  }
+]
