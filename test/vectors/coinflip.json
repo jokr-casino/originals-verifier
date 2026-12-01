@@ -1,5 +1,30 @@
 [
   {
+    "id": "coinflip-01",
+    "case": "cashout-1",
+    "game": "coinflip",
+    "source": "production",
+    "playedOn": "2026-12-01",
+    "input": {
+      "serverSeed": "dad1ff0211c884a7a7ef43f9d93ebc4730eb3c6b744c75b6fdba02e53a2d3e57",
+      "clientSeed": "2547b38640b737cf",
+      "nonce": 1,
+      "serverSeedHash": "38a54244b20053e742ae959e2cd0c8572cbbb05a7cc45e8fe7460cdc38e8b530",
+      "picks": [
+        "heads"
+      ],
+      "stake": 83
+    },
+    "expected": {
+      "flips": [
+        0
+      ],
+      "wins": 1,
+      "outcome": "cashout",
+      "payout": 165
+    }
+  },
+  {
     "id": "coinflip-ref-01",
     "case": "lost-0",
     "game": "coinflip",

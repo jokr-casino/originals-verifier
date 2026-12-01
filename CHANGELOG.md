@@ -2,6 +2,11 @@
 
 All notable changes to this project are listed here. Versions follow [Semantic Versioning](https://semver.org/).
 
+## 0.1.1 - 2026-12-01
+
+- Coinflip and Duel now have production test vectors (real rounds with revealed seeds). Their server-code vectors are kept as extra cases.
+- No change to the verification code.
+
 ## 0.1.0 - 2026-12-01
 
 First public version.

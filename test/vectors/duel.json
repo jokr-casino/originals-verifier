@@ -1,5 +1,54 @@
 [
   {
+    "id": "duel-01",
+    "case": "lost-1r",
+    "game": "duel",
+    "source": "production",
+    "playedOn": "2026-12-01",
+    "input": {
+      "serverSeed": "22c61f027ac0c31d75def3381d682a05e6693862f6a1ee01fcd656ab0fa1f04f",
+      "clientSeed": "67001c1d6c3532c7",
+      "nonce": 0,
+      "serverSeedHash": "899e23332c5529f9c025c5b124f1ed6485b31393450fe2f30af912b350a23f1a",
+      "rounds": 1,
+      "pot": 200
+    },
+    "expected": {
+      "houseCards": [
+        "red"
+      ],
+      "commission": {
+        "fee": 2
+      }
+    }
+  },
+  {
+    "id": "duel-02",
+    "case": "won-4r",
+    "game": "duel",
+    "source": "production",
+    "playedOn": "2026-12-01",
+    "input": {
+      "serverSeed": "dad1ff0211c884a7a7ef43f9d93ebc4730eb3c6b744c75b6fdba02e53a2d3e57",
+      "clientSeed": "2547b38640b737cf",
+      "nonce": 0,
+      "serverSeedHash": "38a54244b20053e742ae959e2cd0c8572cbbb05a7cc45e8fe7460cdc38e8b530",
+      "rounds": 4,
+      "pot": 200
+    },
+    "expected": {
+      "houseCards": [
+        "red",
+        "orange",
+        "blue",
+        "red"
+      ],
+      "commission": {
+        "fee": 2
+      }
+    }
+  },
+  {
     "id": "duel-ref-01",
     "case": "server-code",
     "game": "duel",

@@ -100,17 +100,16 @@ A check also says nothing about account limits (maximum bet, maximum win), which
 `npm test` replays the files in `test/vectors/`. Each vector carries a `source` field:
 
 - `production`: a real round played on jokr.casino, whose seed has since been revealed. The file contains the revealed seeds, the nonce, the options, the expected result and the day of the round. It contains no account, bet or player identifier.
-- `server-code`: **not a real round.** The expected values were produced by the game server's own code on seeds that were never used in play.
+- `server-code`: **not a real round.** The expected values were produced by the game server's own code on seeds that were never used in play. They add cases next to the production vectors.
 
 | Game | Vectors in this version |
 | --- | --- |
 | Crash (crash point, round hash, chain link) | production |
 | Crash (cash-out rounding) | **server-code** - a real round would require publishing a player identifier |
 | Dice, Limbo, Plinko, Wheel, Hilo, Keno, Mines, Roulette, Blackjack | production |
-| **Coinflip** | **server-code only** - no production round with a revealed seed is available yet |
-| **Duel** | **server-code only** - no production round with a revealed seed is available yet |
+| Coinflip, Duel | production, plus server-code vectors for extra cases |
 
-Coinflip and Duel are therefore checked against the server's code, but not yet against a round that a player actually played. Production vectors for these two games will be added in a later version and listed in `CHANGELOG.md`.
+Every one of the 12 games is checked against at least one round that was really played.
 
 ## How this repository is kept identical to the game servers
 

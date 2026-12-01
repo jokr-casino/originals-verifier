@@ -1,6 +1,6 @@
 {
   "name": "@jokr-casino/originals-verifier",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Open-source verifier for JOKR Originals rounds: recompute a result from the published hash, seeds and nonce.",
   "type": "module",
   "license": "MIT",

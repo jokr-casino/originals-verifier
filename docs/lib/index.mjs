@@ -12,7 +12,7 @@ import { verifyRoulette } from './games/roulette.mjs';
 import { verifyBlackjack } from './games/blackjack.mjs';
 import { verifyDuel } from './games/duel.mjs';
 
-export const VERSION = '0.1.0';
+export const VERSION = '0.1.1';
 export { SCHEME } from './core.mjs';
 
 /** The 12 games, with the inputs each one accepts (used by the command line and by the web page). */
